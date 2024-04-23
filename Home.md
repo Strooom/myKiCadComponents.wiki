@@ -11,6 +11,8 @@ Here are the main problems with the free libraries:
 * the footprint layout uses settings for different manufacturers
 * the symbol has dirty data in its fields and is missing the fields you need
 * the footprint has dirty data in its fields and is missing the fields you need
-* inconsistent pin 1 marking, or pin 1 marking collides with neighbor component 
+* inconsistent pin 1 marking, or pin 1 marking collides with neighbor component
+* silkscreen under the SMD component, which leads to manufacturing problems
+* courtyard not on grid, leading to inefficient placing of components
 
 
