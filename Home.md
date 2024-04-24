@@ -1,10 +1,11 @@
 # Top quality components for a top quality design
 
-creating components for your electronics schematic and PCB layout takes time, and lots of libraries are available on internet sites such as SnapEDA, SamacSys or are provided by their vendors.
+A schematic for an electronic circuit contains (reusable) components, often called 'symbols'. Likewise, the layout of the Printed Circuit Board (PCB) also contains (reusable) components, often called 'footprints'.
+All major electronics design CAD applications contain libraries with such components. These are complemented with additional libraries offered by websites such as SnapEda or SamacSys and often also by vendors of electronic components.
 
-Those component libraries can get you jumpstarted, but if you want to reach a higher quality in your design, you will need to create the components yourself.
-
-Here are the main problems with the free libraries:
+So at first sight it looks like there are plenty sources for the schematic symbols and pcb-layout footprints, and as such there is no reason to design your own, a task which can be time-consuming.
+Using those components certainly can get your design jumpstarted and save you a lot of time initially, however, on closer inspection, there are lot of problems with the common libraries of components :
+* if you use components from different libraries, they will likely have an inconsistent design (line-sizes, pin-naming, colors, ...), and so your schematic and pcb-layout will be inconsistent as well
 * the symbols are not suitable for an easy to read schematic
 * the footprints are missing a 3D model
 * the pin-types are generic because component can be used in several ways
