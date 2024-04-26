@@ -10,7 +10,7 @@ Using those components certainly can get your design jumpstarted and save you a 
 * the footprints are missing a 3D model
 * the pin-types are generic because component can be used in several ways
 * the footprint layout uses settings for different manufacturers
-* the symbol has dirty data in its fields and is missing the fields you need
+* the symbol has dirty data in its metadata-fields and is missing the fields you need. Field names are cryptic abbreviations and can cause confusion and errors during manufacturing
 * the footprint has dirty data in its fields and is missing the fields you need
 * inconsistent pin 1 marking, or pin 1 marking collides with neighbor component
 * silkscreen under the SMD component, which leads to manufacturing problems
